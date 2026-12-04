@@ -1,4 +1,4 @@
-<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/7e762596-9d04-4826-9b16-f191c04118b5" /># Build an Ontology from a Semantic Model in Fabric IQ
+# Build an Ontology from a Semantic Model in Fabric IQ
 
 ## Introduction
 
@@ -166,6 +166,8 @@ Upload the reference data files.
 
 <img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/e249d003-4742-46af-bb2e-cd4c8483cf64" />
 
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/7e762596-9d04-4826-9b16-f191c04118b5" />
+
 ## Sub-Activity 2.4: Convert Files to Tables
 
 Convert uploaded files into Delta tables.
@@ -234,9 +236,9 @@ Load the historical readings file.
 | OxygenSaturation | Numeric |
 | RespiratoryRate | Numeric |
 
-- [ ] Correct inferred types if necessary.
-- [ ] Select **Finish**.
-- [ ] Wait for ingestion to complete.
+- [X] Correct inferred types if necessary.
+- [X] Select **Finish**.
+- [X] Wait for ingestion to complete.
 
 ## Validation
 
@@ -293,7 +295,6 @@ Create a Power BI semantic model using the lakehouse tables.
 
 <img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/8e9a9098-6632-40a9-ade7-4695eda9cc08" />
 
-
 ---
 
 # Activity 5: Define Relationships
@@ -311,31 +312,45 @@ Create the business relationships that become ontology relationships.
 
 ### Relationship 1
 
-- [ ] Create relationship:
+- [X] Create relationship:
   - From: `departments.HospitalId`
   - To: `hospitals.HospitalId`
 
 ### Relationship 2
 
-- [ ] Create relationship:
+- [X] Create relationship:
   - From: `rooms.DepartmentId`
   - To: `departments.DepartmentId`
 
 ### Relationship 3
 
-- [ ] Create relationship:
+- [X] Create relationship:
   - From: `patients.CurrentRoomId`
   - To: `rooms.RoomId`
 
 ### Relationship 4
 
-- [ ] Create relationship:
+- [X] Create relationship:
   - From: `vitalsignequipment.PatientId`
   - To: `patients.PatientId`
 
 ## Validation
 
-- [ ] Verify exactly 4 active relationships exist.
+- [X] Verify exactly 4 active relationships exist.
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/354dfbf6-2703-41e7-9f59-f1fe2e51e25d" />
+
+<img width="3839" height="2158" alt="image" src="https://github.com/user-attachments/assets/aa5a00c7-0256-4f72-9cd5-8fabbeea21d1" />
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/c395657f-893f-47e9-b24f-0a6760c57e18" />
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/953d76a0-6574-4272-8b73-8f13fed983b2" />
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/698124c7-19f6-4844-8af8-0fc22c655e92" />
+
+<img width="3838" height="2159" alt="image" src="https://github.com/user-attachments/assets/26f1b5bf-92f0-4d37-bfa5-7d47a1d4c08d" />
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/ca096b3e-a650-45f6-9ccb-00a2cb0ef4e6" />
 
 ---
 
@@ -345,18 +360,26 @@ Generate an ontology from the semantic model.
 
 ## Sub-Activity 6.1: Generate Ontology
 
-- [ ] Select **Generate Ontology**.
-- [ ] Select **Get started** if prompted.
+- [X] Select **Generate Ontology**.
+- [X] Select **Get started** if prompted.
 - [ ] Enter `LamnaHealthcareOntology`.
-- [ ] Select the workspace.
-- [ ] Select **Create**.
-- [ ] Wait for generation to complete.
+- [X] Select the workspace.
+- [X] Select **Create**.
+- [X] Wait for generation to complete.
 
 ## Validation
 
-- [ ] Verify the ontology contains:
+- [X] Verify the ontology contains:
   - 5 entity types
   - 4 relationship types
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/000e961d-03e4-4215-9d02-aeb8a91611a1" />
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/616ba825-7d94-4256-9cc0-450dccadb922" />
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/81738e0b-e8cb-4b6d-9f5a-2f00e9289acd" />
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/b656df66-b992-440d-b6cd-fcdfc5c9a720" />
 
 ---
 
@@ -368,27 +391,38 @@ Define unique keys for every entity type.
 
 ### hospitals
 
-- [ ] Set entity key to `HospitalId`.
+- [X] Set entity key to `HospitalId`.
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/1150e74a-bc22-49ea-96ff-5f00403ac246" />
 
 ### departments
 
-- [ ] Set entity key to `DepartmentId`.
+- [X] Set entity key to `DepartmentId`.
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/068e24de-b111-4961-a898-1c6cbc987160" />
 
 ### rooms
 
-- [ ] Set entity key to `RoomId`.
+- [X] Set entity key to `RoomId`.
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/a7a83963-2330-4ab5-8f32-d306daa46029" />
+
 
 ### patients
 
-- [ ] Set entity key to `PatientId`.
+- [X] Set entity key to `PatientId`.
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/7137e277-484d-4aca-9fd6-755ead32f796" />
 
 ### vitalsignequipment
 
-- [ ] Set entity key to `EquipmentId`.
+- [X] Set entity key to `EquipmentId`.
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/e1234b2e-f27a-4215-9271-e93a6b103ed2" />
 
 ## Validation
 
-- [ ] Verify all entity types have a key defined.
+- [X] Verify all entity types have a key defined.
 
 ---
 
@@ -407,12 +441,14 @@ Verify:
 | patients_to_rooms | CurrentRoomId | RoomId |
 | vitalsignequipment_to_patients | PatientId | PatientId |
 
-- [ ] Verify **Use mapping table?** is **Off** for all relationships.
-- [ ] Correct any incorrect mappings.
-- [ ] Save changes if required.
+- [X] Verify **Use mapping table?** is **Off** for all relationships.
+- [X] Correct any incorrect mappings.
+- [X] Save changes if required.
 
 > [!NOTE]
 > Relationship matching is based on related foreign key values, not entity primary keys.
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/479d4f67-eba0-499d-b52a-b64df9befbba" />
 
 ---
 
@@ -422,18 +458,22 @@ Extend the equipment entity with Eventhouse data.
 
 ## Sub-Activity 9.1: Add Eventhouse Binding
 
-- [ ] Open `vitalsignequipment`.
-- [ ] Select **Manage property bindings**.
-- [ ] Select **Add binding and properties**.
-- [ ] Add source `VitalSignsReadings`.
-- [ ] Select table `VitalSignsReadings`.
-- [ ] Configure:
+- [X] Open `vitalsignequipment`.
+- [X] Select **Manage property bindings**.
+- [X] Select **Add binding and properties**.
+- [X] Add source `VitalSignsReadings`.
+- [X] Select table `VitalSignsReadings`.
+- [X] Configure:
   - vitalsignequipment column = `EquipmentId`
   - VitalSignsReadings column = `EquipmentId`
-- [ ] Save changes.
+- [X] Save changes.
 
 > [!NOTE]
 > Keep `vitalsignequipment` as the primary source.
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/b70920cb-ef95-46e8-9bcf-5025c0ba67d8" />
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/47532d98-db4c-41a9-a465-b5c930553aaa" />
 
 ## Sub-Activity 9.2: Verify Time-Series Properties
 
@@ -446,17 +486,21 @@ Verify:
 | OxygenSaturation | Timeseries<Integer> | Timestamp |
 | RespiratoryRate | Timeseries<Integer> | Timestamp |
 
-- [ ] Verify all time-series properties use `Timestamp`.
-- [ ] Keep all existing static properties.
-- [ ] Save changes.
-- [ ] Exit the binding editor.
+- [X] Verify all time-series properties use `Timestamp`.
+- [X] Keep all existing static properties.
+- [X] Save changes.
+- [X] Exit the binding editor.
 
 ## Validation
 
-- [ ] Verify the properties grid contains:
+- [X] Verify the properties grid contains:
   - 5 static properties
   - time-series properties
-- [ ] Verify entity key remains `EquipmentId`.
+- [X] Verify entity key remains `EquipmentId`.
+
+<img width="3839" height="2157" alt="image" src="https://github.com/user-attachments/assets/b44e853a-1d0e-4f64-b87b-b48f5a3eb221" />
+
+<img width="3839" height="2157" alt="image" src="https://github.com/user-attachments/assets/0fb22640-ad9e-4dc7-a1c1-3d431e561b7a" />
 
 ---
 
@@ -466,13 +510,15 @@ Review ontology instances and bindings.
 
 ## Sub-Activity 10.1: Validate Room Instances
 
-- [ ] Open `rooms` > **Instances**.
-- [ ] Verify 10 room records exist.
-- [ ] Locate room `ICU-302`.
-- [ ] Verify:
+- [X] Open `rooms` > **Instances**.
+- [X] Verify 10 room records exist.
+- [X] Locate room `ICU-302`.
+- [X] Verify:
   - RoomId = 2
   - DepartmentId = 1
   - RoomType = Critical Care
+
+<img width="3839" height="2158" alt="image" src="https://github.com/user-attachments/assets/e87af85e-e0e3-40f5-a67b-da6bd1ab920e" />
 
 ## Sub-Activity 10.2: Validate Entity Counts
 
@@ -486,22 +532,27 @@ Verify:
 | patients | 5 |
 | vitalsignequipment | 5 |
 
-- [ ] Validate each entity count.
+- [X] Validate each entity count.
 
 ## Sub-Activity 10.3: Validate Data Relationships
 
-- [ ] Verify patient `1002` has `CurrentRoomId = 2`.
-- [ ] Verify equipment `VS-1002` has:
+- [X] Verify patient `1002` has `CurrentRoomId = 2`.
+- [X] Verify equipment `VS-1002` has:
   - PatientId = 1002
   - RoomId = 2
 
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/c856f5c8-4ece-4a5f-aee6-6068d5377b0f" />
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/77e2c899-3ad3-434a-ab6d-8e1280a46d2b" />
+
+
 ## Sub-Activity 10.4: Validate Time-Series Binding
 
-- [ ] Reopen property bindings.
-- [ ] Verify source `VitalSignsReadings`.
-- [ ] Verify `EquipmentId` linkage.
-- [ ] Verify time-series mappings.
-- [ ] Close without changes.
+- [X] Reopen property bindings.
+- [X] Verify source `VitalSignsReadings`.
+- [X] Verify `EquipmentId` linkage.
+- [X] Verify time-series mappings.
+- [X] Close without changes.
 
 ### Expected Result
 
@@ -573,12 +624,12 @@ At completion:
 
 Remove all resources created during the lab.
 
-- [ ] Open the workspace.
-- [ ] Select **Workspace settings**.
-- [ ] Open **General**.
-- [ ] Select **Remove this workspace**.
-- [ ] Confirm the workspace being deleted.
-- [ ] Select **Delete**.
+- [X] Open the workspace.
+- [X] Select **Workspace settings**.
+- [X] Open **General**.
+- [X] Select **Remove this workspace**.
+- [X] Confirm the workspace being deleted.
+- [X] Select **Delete**.
 
 > [!WARNING]
 > Deleted workspaces are retained according to tenant retention policies.
